@@ -1,5 +1,7 @@
 # StreamBD — Video Streaming Platform
 
+**▶ Live Demo: [https://streambd-mu.vercel.app](https://streambd-mu.vercel.app)**
+
 A YouTube-style video streaming platform with a calm, deep professional design.
 
 ## Features
