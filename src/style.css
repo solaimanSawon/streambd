@@ -11,7 +11,7 @@ input, select, textarea {
 input:focus, select:focus, textarea:focus { outline: none; border-color: #7d8c84; }
 label { display: block; font-weight: 600; color: #a1a1aa; margin: 16px 0 7px; text-align: left; }
 h1, h2, h3 { color: #fafafa; }
-code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4a8; word-break: break-all; }
+code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #8fb0d9; word-break: break-all; }
 
 /* ---------- top bar ---------- */
 .topbar {
@@ -25,10 +25,10 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
   color: #fafafa; letter-spacing: -.5px; flex: none; padding: 0;
 }
 .logo-play {
-  width: 34px; height: 24px; border-radius: 7px; background: #9db4a8; color: #0a0a0b;
+  width: 34px; height: 24px; border-radius: 7px; background: #8fb0d9; color: #0a0a0b;
   display: inline-flex; align-items: center; justify-content: center; font-size: .72rem; padding-left: 2px;
 }
-.logo-accent { color: #9db4a8; }
+.logo-accent { color: #8fb0d9; }
 .search { flex: 1; max-width: 640px; margin: 0 auto; display: flex; }
 .search input { border-radius: 999px 0 0 999px; border-right: none; padding: 11px 20px; background: #0e0e11; }
 .search button {
@@ -71,14 +71,14 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 }
 .side-item:hover { background: #141418; }
 .side-item.active { background: #1a1a20; color: #fff; font-weight: 700; }
-.side-icon { width: 24px; text-align: center; font-size: 1.15rem; color: #9db4a8; flex: none; }
+.side-icon { width: 24px; text-align: center; font-size: 1.15rem; color: #8fb0d9; flex: none; }
 .side-divider { height: 1px; background: #222228; margin: 16px 6px; }
 .side-heading {
   font-family: 'JetBrains Mono', monospace; font-size: .76rem; letter-spacing: .1em;
   text-transform: uppercase; color: #71717a; margin: 0 14px 10px;
 }
 .channel-item { gap: 13px; font-size: .96rem; }
-.sub-dot { width: 7px; height: 7px; border-radius: 50%; background: #9db4a8; margin-left: auto; flex: none; }
+.sub-dot { width: 7px; height: 7px; border-radius: 50%; background: #8fb0d9; margin-left: auto; flex: none; }
 .side-foot { color: #52525b; font-size: .84rem; line-height: 1.6; margin: 0 14px; }
 @media (max-width: 900px) {
   .sidebar { width: 72px; padding: 16px 8px; }
@@ -122,7 +122,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
   font-family: 'JetBrains Mono', monospace; font-size: .78rem; padding: 3px 7px; border-radius: 6px;
 }
 .rank {
-  position: absolute; left: 10px; top: 10px; background: rgba(10,10,11,.85); color: #9db4a8;
+  position: absolute; left: 10px; top: 10px; background: rgba(10,10,11,.85); color: #8fb0d9;
   font-family: 'JetBrains Mono', monospace; font-weight: 700; padding: 4px 10px;
   border-radius: 7px; border: 1px solid #333a36;
 }
@@ -142,7 +142,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 .channel-name { color: #a1a1aa; font-size: .94rem; padding: 0; text-align: left; }
 .channel-name:hover { color: #fff; }
 .channel-name.big { color: #fafafa; font-weight: 700; font-size: 1.08rem; }
-.verified { color: #9db4a8; font-size: .82em; }
+.verified { color: #8fb0d9; font-size: .82em; }
 .video-text p { margin: 3px 0 0; color: #8e8e97; font-size: .92rem; }
 .empty {
   border: 1px dashed #2e2e35; border-radius: 14px; padding: 54px 24px; text-align: center;
@@ -176,13 +176,13 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 }
 .subscribe-btn:hover { background: #fff; }
 .subscribe-btn.subscribed { background: #1c1c21; color: #d4d4d8; border: 1px solid #33333b; }
-.own-channel { color: #9db4a8; font-family: 'JetBrains Mono', monospace; font-size: .85rem; margin-left: 12px; }
+.own-channel { color: #8fb0d9; font-family: 'JetBrains Mono', monospace; font-size: .85rem; margin-left: 12px; }
 .watch-actions { display: flex; gap: 12px; align-items: center; }
 .like-group { display: flex; background: #17171c; border: 1px solid #2a2a31; border-radius: 999px; overflow: hidden; }
 .like-btn { padding: 10px 18px; font-weight: 600; color: #d4d4d8; }
 .like-btn:first-child { border-right: 1px solid #2a2a31; }
 .like-btn:hover { background: #1f1f24; }
-.like-btn.active { background: #26262e; color: #9db4a8; }
+.like-btn.active { background: #26262e; color: #8fb0d9; }
 .description-box {
   background: #101013; border: 1px solid #222228; border-radius: 14px;
   padding: 18px 20px; margin-top: 22px; line-height: 1.7;
@@ -194,7 +194,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 .comment-form { display: flex; gap: 14px; margin-bottom: 32px; }
 .comment-input-wrap { flex: 1; }
 .comment-input-wrap input { border: none; border-bottom: 1px solid #33333b; border-radius: 0; background: transparent; padding: 10px 2px; }
-.comment-input-wrap input:focus { border-bottom-color: #9db4a8; }
+.comment-input-wrap input:focus { border-bottom-color: #8fb0d9; }
 .comment-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 12px; }
 .comment { display: flex; gap: 14px; margin-bottom: 26px; }
 .comment-head { margin: 0 0 5px; color: #fafafa; font-size: .94rem; }
@@ -202,7 +202,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 .comment-text { margin: 0 0 8px; line-height: 1.62; color: #dcdce2; }
 .comment-like { color: #a1a1aa; font-size: .9rem; padding: 4px 10px; border-radius: 999px; }
 .comment-like:hover { background: #17171c; color: #fff; }
-.comment-like.active { color: #9db4a8; }
+.comment-like.active { color: #8fb0d9; }
 .up-next h2 { font-size: 1.15rem; margin: 4px 0 18px; }
 .next-card { display: flex; gap: 13px; margin-bottom: 16px; cursor: pointer; }
 .next-thumb { position: relative; width: 168px; flex: none; aspect-ratio: 16/9; border-radius: 11px; overflow: hidden; border: 1px solid #222228; }
@@ -250,11 +250,11 @@ code { font-family: 'JetBrains Mono', monospace; font-size: .82rem; color: #9db4
 .modal h2 { text-align: center; margin: 8px 0 12px; font-size: 1.45rem; }
 .demo-btn {
   width: 100%; margin-top: 13px; padding: 12px; border-radius: 999px;
-  border: 1px dashed #45454f; color: #9db4a8; font-weight: 600;
+  border: 1px dashed #45454f; color: #8fb0d9; font-weight: 600;
 }
-.demo-btn:hover { border-color: #9db4a8; }
+.demo-btn:hover { border-color: #8fb0d9; }
 .auth-switch { text-align: center; color: #8e8e97; margin: 20px 0 0; }
-.auth-switch button { color: #9db4a8; font-weight: 700; padding: 0; }
+.auth-switch button { color: #8fb0d9; font-weight: 700; padding: 0; }
 .toast {
   position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%); z-index: 120;
   background: #e4e4e7; color: #0a0a0b; font-weight: 600; padding: 14px 26px;
